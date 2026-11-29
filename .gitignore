@@ -3,6 +3,9 @@ __pycache__/
 *.py[codz]
 *$py.class
 
+# macOS Finder metadata
+.DS_Store
+
 # C extensions
 *.so
 
@@ -221,3 +224,5 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+/data/summary.csv
+/data/under_target.csv
